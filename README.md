@@ -5,7 +5,7 @@ A fully functional, state-driven e-commerce application built for the Assignment
 ## Important Links
 
 - **Live Website:** [Insert your Vercel/Netlify link here]
-- **Demo Video:** [Insert your Google Drive video link here]
+- **Demo Video:** https://drive.google.com/file/d/1HrrITK2C_zusSJGAbDB9r1sN0I4xahm0/view?usp=drivesdk
 
 ## Screenshot
 
