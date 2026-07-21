@@ -9,7 +9,7 @@ A fully functional, state-driven e-commerce application built for the Assignment
 
 ## Screenshot
 
-![Project Screenshot](Insert your image URL here)
+![Project Screenshot](https://github.com/Sarvesh-88/Sprint-10/blob/main/img-1.png)
 
 ---
 
