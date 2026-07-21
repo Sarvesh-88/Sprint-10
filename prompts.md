@@ -1,9 +1,9 @@
 # To accelerate the development process and resolve specific styling blockers, I utilized AI (Gemini) during this sprint. Below is the log of the prompts used:
 
 ### Prompt 1
-Tool Used: Gemini
-Prompt: "How to implement a dark and light mode theme toggle using HTML, CSS, and JS?"
-Help Received: Understood the core logic of using CSS variables (:root) and manipulating the DOM with Vanilla JavaScript to toggle a .dark-mode class, along with using localStorage to save user preferences.
+**Tool Used: Gemini**
+**Prompt :** "How to implement a dark and light mode theme toggle using HTML, CSS, and JS?"
+**Help Received:** Understood the core logic of using CSS variables (:root) and manipulating the DOM with Vanilla JavaScript to toggle a .dark-mode class, along with using localStorage to save user preferences.
 ### Prompt 2
 Tool Used: Gemini
 Prompt: "When switching to light mode, the text and the card background blend together and disappear. How do I fix this?"
