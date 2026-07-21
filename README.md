@@ -1,16 +1,32 @@
-# React + Vite
+# Sprint - 10  E-Commerce Redux Migration 
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fully functional, state-driven e-commerce application built for the Assignment 1 engineering requirements. This project focuses on migrating global state management from Context API to Redux Toolkit (RTK), featuring dynamic cart calculations and optimized event handling.
 
-Currently, two official plugins are available:
+## Important Links
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Live Website:** [Insert your Vercel/Netlify link here]
+- **Demo Video:** [Insert your Google Drive video link here]
 
-## React Compiler
+## Screenshot
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![Project Screenshot](Insert your image URL here)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Project Overview
+
+### Tech Stack
+
+- **React (Vite)**
+- **Redux Toolkit (@reduxjs/toolkit)**
+- **React-Redux**
+- **React Router DOM**
+- **Data Source:** `dummyjson.com` API
+
+### Features Completed
+
+- **Global Store Architecture:** Successfully completely migrated from Context API to Redux Toolkit, setting up a centralized store (`store.js`) and wrapping the app with `<Provider>`.
+- **Redux Slices:** Implemented `cartSlice` to manage adding products and updating quantities, and `filterSlice` to handle product category filtering.
+- **Smart Navbar:** Features a dynamic shopping cart counter that calculates the total number of items in real-time using `useSelector` and the `.reduce()` array method.
+- **Interactive Product Cards:** Features a functional "Add to Cart" button that dispatches Redux actions.
+- **Event Delegation Handling:** Implemented `e.stopPropagation()` on the Add to Cart button to prevent unwanted event bubbling and route navigation when users interact with the cart button.
